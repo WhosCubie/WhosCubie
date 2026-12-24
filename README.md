@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm WhosCubie 👋
 
-<!--
-**WhosCubie/WhosCubie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Matric student from Pakistan learning **Python** and building my foundation toward **AI Engineering**.
 
-Here are some ideas to get you started:
+### 🎯 Current Focus
+- Mastering Python fundamentals (`CS50P`)
+- Building consistent problem-solving habits alongside school math
+- Uploading small, practical scripts and working toward my first real apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Learning
+`Python` • `Git & GitHub` • `Math Foundations`
+
+---
+*Just getting started — stay tuned for projects!*
