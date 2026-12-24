@@ -1,4 +1,4 @@
-# Hi, I'm WhosCubie 👋
+# Hi, I'm Ahmad Imran (WhosCubie) 👋
 
 I'm a Matric student from Pakistan learning **Python** and building my foundation toward **AI Engineering**.
 
